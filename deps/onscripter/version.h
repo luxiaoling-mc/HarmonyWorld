@@ -1,0 +1,4 @@
+#define ONS_OHOS_VERSION "1.0.0"
+#define ONS_JH_VERSION "0.8.0"
+#define ONS_VERSION "20260317"
+#define NSC_VERSION 296

@@ -1,0 +1,24 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Settings",
+    "pages/GameView",
+    "pages/settings/GeneralSettings",
+    "pages/settings/RomSettings",
+    "pages/settings/SaveFilesSettings",
+    "pages/settings/SystemSettings",
+    "pages/settings/VideoSettings",
+    "pages/settings/AudioSettings",
+    "pages/settings/InputSettings",
+    "pages/settings/RetroAchievementsSettings",
+    "pages/settings/CheatsSettings",
+    "pages/settings/DSiWareManager",
+    "pages/settings/FirmwareSettings",
+    "pages/settings/CustomBiosSettings",
+    "pages/settings/RewindSettings",
+    "pages/settings/KeyMappingSettings",
+    "pages/settings/LayoutsSettings",
+    "pages/settings/GameConfigSettings",
+    "pages/settings/AboutSettings"
+  ]
+}

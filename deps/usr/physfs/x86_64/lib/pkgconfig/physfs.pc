@@ -1,0 +1,11 @@
+prefix=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/physfs/x86_64
+exec_prefix=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/physfs/x86_64
+libdir=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/physfs/x86_64/lib
+includedir=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/physfs/x86_64/include
+
+Name: PhysicsFS
+Description: PhysicsFS is a library to provide abstract access to various archives.
+URL: https://icculus.org/physfs/
+Version: 3.2.0
+Libs: -L${libdir} -lphysfs
+Cflags: -I${includedir}

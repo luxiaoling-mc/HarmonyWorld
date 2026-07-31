@@ -1,0 +1,11 @@
+prefix=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/fmt/armeabi-v7a
+exec_prefix=/home/admin/Downloads/tpc_c_cplusplus/lycium/usr/fmt/armeabi-v7a
+libdir=${exec_prefix}/lib
+includedir=${prefix}/include
+
+Name: fmt
+Description: A modern formatting library
+Version: 10.0.0
+Libs: -L${libdir} -lfmt
+Cflags: -I${includedir}
+

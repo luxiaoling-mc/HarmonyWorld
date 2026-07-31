@@ -1,0 +1,1 @@
+for f in *; do [ -f "$f" ] && xxd -i "$f" | sed 's/\(unsigned char\) \(.*\) =/unsigned char ___shader_\2 =/' | sed 's/\(unsigned int\) \(.*\)_len =/unsigned int ___shader_\2_len =/' > "${f}.xxd"; done

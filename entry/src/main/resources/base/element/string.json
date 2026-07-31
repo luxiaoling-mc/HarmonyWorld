@@ -1,0 +1,3084 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "HarmonyWorld Core"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "HarmonyWorld Core"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "HarmonyWorld"
+    },
+    {
+      "name": "title",
+      "value": "HarmonyWorld"
+    },
+    {
+      "name": "aware",
+      "value": "Request permission"
+    },
+    {
+      "name": "app_version",
+      "value": "1.0.0"
+    },
+    {
+      "name": "loading",
+      "value": "加载中..."
+    },
+    {
+      "name": "settings",
+      "value": "设置"
+    },
+    {
+      "name": "cancel",
+      "value": "取消"
+    },
+    {
+      "name": "confirm",
+      "value": "确定"
+    },
+    {
+      "name": "enabled",
+      "value": "已启用"
+    },
+    {
+      "name": "disabled",
+      "value": "已禁用"
+    },
+    {
+      "name": "not_set",
+      "value": "未设置"
+    },
+    {
+      "name": "open_dir",
+      "value": "打开目录"
+    },
+    {
+      "name": "dir_not_set",
+      "value": "目录未设置"
+    },
+    {
+      "name": "cat_general",
+      "value": "通用"
+    },
+    {
+      "name": "cat_general_desc",
+      "value": "主题、快进速度、回放、金手指"
+    },
+    {
+      "name": "cat_input",
+      "value": "控制"
+    },
+    {
+      "name": "cat_input_desc",
+      "value": "按键映射、布局、触摸反馈"
+    },
+    {
+      "name": "cat_video",
+      "value": "图形"
+    },
+    {
+      "name": "cat_video_desc",
+      "value": "渲染器、分辨率、滤镜"
+    },
+    {
+      "name": "cat_audio",
+      "value": "声音"
+    },
+    {
+      "name": "cat_audio_desc",
+      "value": "音量、延迟、麦克风"
+    },
+    {
+      "name": "cat_save",
+      "value": "文件管理"
+    },
+    {
+      "name": "cat_save_desc",
+      "value": "ROM 目录、存档位置、即时存档"
+    },
+    {
+      "name": "cat_system",
+      "value": "系统"
+    },
+    {
+      "name": "cat_system_desc",
+      "value": "固件设置、BIOS 配置、DSiWare"
+    },
+    {
+      "name": "cat_ra",
+      "value": "成就系统"
+    },
+    {
+      "name": "cat_ra_desc",
+      "value": "RetroAchievements 成就追踪、排行榜"
+    },
+    {
+      "name": "cat_about",
+      "value": "关于"
+    },
+    {
+      "name": "cat_about_desc",
+      "value": "版本信息、隐私政策、开源协议"
+    },
+    {
+      "name": "section_appearance",
+      "value": "外观"
+    },
+    {
+      "name": "section_performance",
+      "value": "性能"
+    },
+    {
+      "name": "section_cheats",
+      "value": "作弊"
+    },
+    {
+      "name": "section_language",
+      "value": "语言"
+    },
+    {
+      "name": "language_setting",
+      "value": "界面语言"
+    },
+    {
+      "name": "default_tab",
+      "value": "首页默认选项卡"
+    },
+    {
+      "name": "game_list_view",
+      "value": "游戏列表视图"
+    },
+    {
+      "name": "fast_forward_speed",
+      "value": "快进速度"
+    },
+    {
+      "name": "rewind_settings",
+      "value": "回放设置"
+    },
+    {
+      "name": "enable_cheats",
+      "value": "启用金手指"
+    },
+    {
+      "name": "opt_light",
+      "value": "浅色"
+    },
+    {
+      "name": "opt_dark",
+      "value": "深色"
+    },
+    {
+      "name": "opt_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "opt_recent_games",
+      "value": "最近的游戏"
+    },
+    {
+      "name": "opt_all_games",
+      "value": "所有游戏"
+    },
+    {
+      "name": "opt_list",
+      "value": "列表"
+    },
+    {
+      "name": "opt_grid",
+      "value": "网格"
+    },
+    {
+      "name": "opt_unlimited",
+      "value": "无限制"
+    },
+    {
+      "name": "opt_none",
+      "value": "无"
+    },
+    {
+      "name": "opt_linear",
+      "value": "线性"
+    },
+    {
+      "name": "opt_cubic",
+      "value": "三次"
+    },
+    {
+      "name": "opt_hidden",
+      "value": "隐藏"
+    },
+    {
+      "name": "opt_top_left",
+      "value": "左上"
+    },
+    {
+      "name": "opt_top_center",
+      "value": "上中"
+    },
+    {
+      "name": "opt_top_right",
+      "value": "右上"
+    },
+    {
+      "name": "opt_bottom_left",
+      "value": "左下"
+    },
+    {
+      "name": "opt_bottom_center",
+      "value": "下中"
+    },
+    {
+      "name": "opt_bottom_right",
+      "value": "右下"
+    },
+    {
+      "name": "opt_software",
+      "value": "软件渲染"
+    },
+    {
+      "name": "opt_black_screen",
+      "value": "黑屏"
+    },
+    {
+      "name": "opt_physical_camera",
+      "value": "物理相机"
+    },
+    {
+      "name": "opt_static_image",
+      "value": "静态图片"
+    },
+    {
+      "name": "opt_original",
+      "value": "原始（经典）"
+    },
+    {
+      "name": "opt_smooth_linear",
+      "value": "平滑（线性）"
+    },
+    {
+      "name": "opt_smooth_cosine",
+      "value": "平滑（余弦）"
+    },
+    {
+      "name": "opt_hq_cubic",
+      "value": "高质量（三次）"
+    },
+    {
+      "name": "opt_auto",
+      "value": "自动"
+    },
+    {
+      "name": "opt_low",
+      "value": "低"
+    },
+    {
+      "name": "opt_medium",
+      "value": "中"
+    },
+    {
+      "name": "opt_high",
+      "value": "高"
+    },
+    {
+      "name": "opt_blow",
+      "value": "吹气模拟"
+    },
+    {
+      "name": "opt_device_mic",
+      "value": "设备麦克风"
+    },
+    {
+      "name": "opt_always_visible",
+      "value": "始终显示"
+    },
+    {
+      "name": "opt_hide_sys_btn",
+      "value": "连接手柄时隐藏系统按钮"
+    },
+    {
+      "name": "opt_hide_mapped",
+      "value": "连接手柄时隐藏已映射按钮"
+    },
+    {
+      "name": "opt_always_hidden",
+      "value": "始终隐藏"
+    },
+    {
+      "name": "opt_japanese",
+      "value": "日语"
+    },
+    {
+      "name": "opt_english",
+      "value": "英语"
+    },
+    {
+      "name": "opt_french",
+      "value": "法语"
+    },
+    {
+      "name": "opt_german",
+      "value": "德语"
+    },
+    {
+      "name": "opt_italian",
+      "value": "意大利语"
+    },
+    {
+      "name": "opt_spanish",
+      "value": "西班牙语"
+    },
+    {
+      "name": "color_gray",
+      "value": "灰色"
+    },
+    {
+      "name": "color_brown",
+      "value": "棕色"
+    },
+    {
+      "name": "color_red",
+      "value": "红色"
+    },
+    {
+      "name": "color_pink",
+      "value": "粉色"
+    },
+    {
+      "name": "color_orange",
+      "value": "橙色"
+    },
+    {
+      "name": "color_yellow",
+      "value": "黄色"
+    },
+    {
+      "name": "color_light_green",
+      "value": "浅绿"
+    },
+    {
+      "name": "color_green",
+      "value": "绿色"
+    },
+    {
+      "name": "color_dark_blue",
+      "value": "深蓝"
+    },
+    {
+      "name": "color_light_blue",
+      "value": "浅蓝"
+    },
+    {
+      "name": "color_sky_blue",
+      "value": "天蓝"
+    },
+    {
+      "name": "color_blue",
+      "value": "蓝色"
+    },
+    {
+      "name": "color_midnight",
+      "value": "午夜蓝"
+    },
+    {
+      "name": "color_purple",
+      "value": "紫色"
+    },
+    {
+      "name": "color_violet",
+      "value": "紫罗兰"
+    },
+    {
+      "name": "color_magenta",
+      "value": "品红"
+    },
+    {
+      "name": "section_render",
+      "value": "渲染"
+    },
+    {
+      "name": "section_display",
+      "value": "显示"
+    },
+    {
+      "name": "section_dsi_camera",
+      "value": "DSi 相机"
+    },
+    {
+      "name": "renderer",
+      "value": "渲染器"
+    },
+    {
+      "name": "internal_resolution",
+      "value": "内部分辨率"
+    },
+    {
+      "name": "internal_resolution_desc",
+      "value": "倍率越高画面越清晰，性能消耗越大"
+    },
+    {
+      "name": "threaded_rendering",
+      "value": "多线程渲染"
+    },
+    {
+      "name": "threaded_rendering_desc",
+      "value": "利用多核 CPU 加速软件渲染"
+    },
+    {
+      "name": "filter",
+      "value": "滤镜"
+    },
+    {
+      "name": "fps_counter",
+      "value": "FPS 计数器位置"
+    },
+    {
+      "name": "camera_source",
+      "value": "相机源"
+    },
+    {
+      "name": "camera_image",
+      "value": "相机图片"
+    },
+    {
+      "name": "camera_image_desc",
+      "value": "用作相机输入的静态图片"
+    },
+    {
+      "name": "renderer_restart",
+      "value": "渲染器更改需要重启应用才能生效"
+    },
+    {
+      "name": "section_sound",
+      "value": "声音"
+    },
+    {
+      "name": "section_mic",
+      "value": "麦克风"
+    },
+    {
+      "name": "section_sfx",
+      "value": "按键音效"
+    },
+    {
+      "name": "section_bgm",
+      "value": "背景音乐"
+    },
+    {
+      "name": "enable_sound",
+      "value": "启用声音"
+    },
+    {
+      "name": "audio_quality",
+      "value": "音频质量"
+    },
+    {
+      "name": "audio_quality_desc",
+      "value": "质量越高声音越平滑，性能消耗越大"
+    },
+    {
+      "name": "bitrate",
+      "value": "比特率"
+    },
+    {
+      "name": "volume",
+      "value": "音量"
+    },
+    {
+      "name": "audio_latency",
+      "value": "音频延迟"
+    },
+    {
+      "name": "audio_latency_desc",
+      "value": "低延迟更即时，但可能出现爆音"
+    },
+    {
+      "name": "mic_source",
+      "value": "麦克风源"
+    },
+    {
+      "name": "sfx_toggle",
+      "value": "按键音效"
+    },
+    {
+      "name": "sfx_volume",
+      "value": "音效音量"
+    },
+    {
+      "name": "bgm_toggle",
+      "value": "背景音乐"
+    },
+    {
+      "name": "bgm_desc",
+      "value": "进入游戏时自动暂停"
+    },
+    {
+      "name": "bgm_volume",
+      "value": "背景音乐音量"
+    },
+    {
+      "name": "section_config",
+      "value": "配置"
+    },
+    {
+      "name": "section_feedback",
+      "value": "按键反馈"
+    },
+    {
+      "name": "key_mapping",
+      "value": "按键映射"
+    },
+    {
+      "name": "key_mapping_desc",
+      "value": "配置手柄按钮映射"
+    },
+    {
+      "name": "layout_manager",
+      "value": "布局管理"
+    },
+    {
+      "name": "layout_manager_desc",
+      "value": "自定义屏幕按钮的位置和大小"
+    },
+    {
+      "name": "soft_input_behaviour",
+      "value": "触屏按键行为"
+    },
+    {
+      "name": "haptic_feedback",
+      "value": "按键震动"
+    },
+    {
+      "name": "haptic_strength",
+      "value": "振动强度"
+    },
+    {
+      "name": "input_opacity",
+      "value": "触屏按键透明度"
+    },
+    {
+      "name": "section_rom_dir",
+      "value": "ROM 目录"
+    },
+    {
+      "name": "section_rom_display",
+      "value": "显示"
+    },
+    {
+      "name": "section_cache",
+      "value": "缓存"
+    },
+    {
+      "name": "search_dir",
+      "value": "搜索目录"
+    },
+    {
+      "name": "icon_scaling",
+      "value": "图标缩放"
+    },
+    {
+      "name": "rom_cache_limit",
+      "value": "ROM 缓存大小上限"
+    },
+    {
+      "name": "clear_rom_cache",
+      "value": "清除 ROM 缓存"
+    },
+    {
+      "name": "clear",
+      "value": "清除"
+    },
+    {
+      "name": "current_cache_size_fmt",
+      "value": "当前缓存大小: ${size}"
+    },
+    {
+      "name": "cache_empty",
+      "value": "缓存已为空"
+    },
+    {
+      "name": "clear_cache_title",
+      "value": "清除 ROM 缓存"
+    },
+    {
+      "name": "cache_cleared",
+      "value": "ROM 缓存已清除"
+    },
+    {
+      "name": "clear_cache_failed",
+      "value": "清除缓存失败"
+    },
+    {
+      "name": "rom_dir_not_set",
+      "value": "ROM 目录未设置"
+    },
+    {
+      "name": "section_game_save",
+      "value": "游戏存档（游戏内保存的进度）"
+    },
+    {
+      "name": "section_cheats_dir",
+      "value": "金手指"
+    },
+    {
+      "name": "cheats_dir",
+      "value": "金手指目录"
+    },
+    {
+      "name": "section_save_state",
+      "value": "即时存档（模拟器快照，支持多个槽位）"
+    },
+    {
+      "name": "save_dir",
+      "value": "存档目录"
+    },
+    {
+      "name": "state_dir",
+      "value": "即时存档目录"
+    },
+    {
+      "name": "slot_count",
+      "value": "槽位数量"
+    },
+    {
+      "name": "section_firmware",
+      "value": "固件"
+    },
+    {
+      "name": "section_dsi",
+      "value": "DSi"
+    },
+    {
+      "name": "internal_firmware",
+      "value": "内部固件设置"
+    },
+    {
+      "name": "internal_firmware_desc",
+      "value": "用户名、语言、主题色等"
+    },
+    {
+      "name": "custom_bios",
+      "value": "自定义 BIOS 和固件"
+    },
+    {
+      "name": "custom_bios_desc",
+      "value": "使用自定义的 BIOS/固件文件替代内置版本"
+    },
+    {
+      "name": "enable_jit",
+      "value": "启用 JIT"
+    },
+    {
+      "name": "jit_desc",
+      "value": "启用即时编译以提高性能"
+    },
+    {
+      "name": "jit_unsupported",
+      "value": "鸿蒙平台不支持 JIT"
+    },
+    {
+      "name": "dsiware_manager",
+      "value": "DSiWare 管理"
+    },
+    {
+      "name": "dsiware_manager_desc",
+      "value": "导入、导出或删除 DSiWare 应用"
+    },
+    {
+      "name": "custom_bios_title",
+      "value": "自定义 BIOS 和固件"
+    },
+    {
+      "name": "section_basic",
+      "value": "基本设置"
+    },
+    {
+      "name": "section_bios_dir",
+      "value": "BIOS 目录"
+    },
+    {
+      "name": "section_network",
+      "value": "网络"
+    },
+    {
+      "name": "use_custom_bios",
+      "value": "使用自定义 BIOS 和固件"
+    },
+    {
+      "name": "use_custom_bios_desc",
+      "value": "关闭时使用内置 FreeBIOS，开启后使用真实 BIOS 和固件文件，可配合显示开机画面使用"
+    },
+    {
+      "name": "show_boot_screen",
+      "value": "显示启动画面"
+    },
+    {
+      "name": "default_system",
+      "value": "默认系统"
+    },
+    {
+      "name": "bios_hint",
+      "value": "请将 BIOS 文件放置到以下固定目录中，应用会自动识别。"
+    },
+    {
+      "name": "ds_bios_dir",
+      "value": "DS BIOS 目录"
+    },
+    {
+      "name": "dsi_bios_dir",
+      "value": "DSi BIOS 目录"
+    },
+    {
+      "name": "random_mac",
+      "value": "随机 MAC 地址"
+    },
+    {
+      "name": "random_mac_desc",
+      "value": "启用后，每次启动时将使用随机 MAC 地址。这可能导致某些游戏认为运行在不同的系统上，并可能破坏基于时间的事件。"
+    },
+    {
+      "name": "not_verified",
+      "value": "未验证"
+    },
+    {
+      "name": "all_files_ready",
+      "value": "✅ 所有文件就绪"
+    },
+    {
+      "name": "missing",
+      "value": "缺失"
+    },
+    {
+      "name": "invalid_size",
+      "value": "大小不正确"
+    },
+    {
+      "name": "ds_bios_status",
+      "value": "DS BIOS 文件状态"
+    },
+    {
+      "name": "dsi_bios_status",
+      "value": "DSi BIOS 文件状态"
+    },
+    {
+      "name": "cheats",
+      "value": "金手指"
+    },
+    {
+      "name": "cheats_settings",
+      "value": "金手指设置"
+    },
+    {
+      "name": "enable_cheats_desc",
+      "value": "开启后可在游戏暂停菜单中管理金手指"
+    },
+    {
+      "name": "no_cheat_data",
+      "value": "暂无金手指数据"
+    },
+    {
+      "name": "cannot_get_game_info",
+      "value": "无法获取游戏信息"
+    },
+    {
+      "name": "load_failed",
+      "value": "加载失败"
+    },
+    {
+      "name": "hardcore_no_cheats",
+      "value": "硬核模式下无法使用金手指"
+    },
+    {
+      "name": "refreshed_online",
+      "value": "已刷新在线金手指"
+    },
+    {
+      "name": "import_success",
+      "value": "导入成功"
+    },
+    {
+      "name": "import_failed",
+      "value": "导入失败"
+    },
+    {
+      "name": "import_cheats_xml",
+      "value": "导入 cheats.xml"
+    },
+    {
+      "name": "online",
+      "value": "在线"
+    },
+    {
+      "name": "local",
+      "value": "本地"
+    },
+    {
+      "name": "section_account",
+      "value": "账户"
+    },
+    {
+      "name": "section_features",
+      "value": "功能"
+    },
+    {
+      "name": "section_indicators",
+      "value": "指示器"
+    },
+    {
+      "name": "logged_in",
+      "value": "已登录"
+    },
+    {
+      "name": "logout",
+      "value": "登出"
+    },
+    {
+      "name": "login",
+      "value": "登录"
+    },
+    {
+      "name": "login_desc",
+      "value": "登录以追踪成就"
+    },
+    {
+      "name": "hardcore_mode",
+      "value": "硬核模式"
+    },
+    {
+      "name": "hardcore_desc",
+      "value": "禁用即时存档和金手指，获得更高成就分数"
+    },
+    {
+      "name": "rich_presence",
+      "value": "丰富状态"
+    },
+    {
+      "name": "rich_presence_desc",
+      "value": "在 RA 个人主页显示当前游戏状态"
+    },
+    {
+      "name": "rich_presence_hardcore",
+      "value": "硬核模式下始终开启"
+    },
+    {
+      "name": "challenge_indicators",
+      "value": "活跃挑战指示器"
+    },
+    {
+      "name": "progress_indicators",
+      "value": "进度指示器"
+    },
+    {
+      "name": "leaderboard_indicators",
+      "value": "排行榜指示器"
+    },
+    {
+      "name": "login_ra",
+      "value": "登录 RetroAchievements"
+    },
+    {
+      "name": "username",
+      "value": "用户名"
+    },
+    {
+      "name": "password",
+      "value": "密码"
+    },
+    {
+      "name": "username_placeholder",
+      "value": "请输入用户名"
+    },
+    {
+      "name": "password_placeholder",
+      "value": "请输入密码"
+    },
+    {
+      "name": "logging_in",
+      "value": "正在登录..."
+    },
+    {
+      "name": "login_error_username",
+      "value": "请输入用户名"
+    },
+    {
+      "name": "login_error_password",
+      "value": "请输入密码"
+    },
+    {
+      "name": "login_error_credentials",
+      "value": "登录失败，请检查用户名和密码"
+    },
+    {
+      "name": "login_error_network",
+      "value": "登录失败，请检查网络连接"
+    },
+    {
+      "name": "version",
+      "value": "版本"
+    },
+    {
+      "name": "based_on_melonds",
+      "value": "基于 melonDS 的 Nintendo DS 模拟器"
+    },
+    {
+      "name": "adapted_harmonyos",
+      "value": "适配 HarmonyOS"
+    },
+    {
+      "name": "links_services",
+      "value": "链接与服务"
+    },
+    {
+      "name": "privacy_policy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "user_agreement",
+      "value": "用户协议"
+    },
+    {
+      "name": "view_source",
+      "value": "查看源码"
+    },
+    {
+      "name": "contact_email",
+      "value": "联系邮箱"
+    },
+    {
+      "name": "share_app",
+      "value": "分享给好友"
+    },
+    {
+      "name": "gpl_notice",
+      "value": "本软件基于 GPL-3.0 协议开源"
+    },
+    {
+      "name": "share_text",
+      "value": "推荐一款 NDS 模拟器，快来试试！\nhttps://appgallery.huawei.com/app/detail?id=app.superedu.nds&channelId=SHARE&source=appshare"
+    },
+    {
+      "name": "pause",
+      "value": "暂停"
+    },
+    {
+      "name": "resume",
+      "value": "继续游戏"
+    },
+    {
+      "name": "resume_short",
+      "value": "继续"
+    },
+    {
+      "name": "save_manager",
+      "value": "存档管理"
+    },
+    {
+      "name": "achievements",
+      "value": "成就"
+    },
+    {
+      "name": "reset",
+      "value": "重置"
+    },
+    {
+      "name": "exit",
+      "value": "返回主菜单"
+    },
+    {
+      "name": "save",
+      "value": "保存"
+    },
+    {
+      "name": "load",
+      "value": "载入"
+    },
+    {
+      "name": "save_state",
+      "value": "保存存档"
+    },
+    {
+      "name": "load_state",
+      "value": "载入存档"
+    },
+    {
+      "name": "delete_state",
+      "value": "删除存档"
+    },
+    {
+      "name": "back",
+      "value": "返回"
+    },
+    {
+      "name": "no_preview",
+      "value": "无预览"
+    },
+    {
+      "name": "dsiware_title",
+      "value": "DSiWare 管理"
+    },
+    {
+      "name": "no_dsiware",
+      "value": "没有已安装的 DSiWare 标题"
+    },
+    {
+      "name": "import_from_file",
+      "value": "从文件导入"
+    },
+    {
+      "name": "import_from_rom_list",
+      "value": "从 ROM 列表导入"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "layout_manager_title",
+      "value": "布局管理"
+    },
+    {
+      "name": "custom_layout",
+      "value": "自定义布局"
+    },
+    {
+      "name": "unnamed_layout",
+      "value": "未命名布局"
+    },
+    {
+      "name": "use_global_layout",
+      "value": "使用全局布局"
+    },
+    {
+      "name": "default_layout",
+      "value": "默认"
+    },
+    {
+      "name": "edit",
+      "value": "编辑"
+    },
+    {
+      "name": "add_component",
+      "value": "添加组件"
+    },
+    {
+      "name": "menu",
+      "value": "菜单"
+    },
+    {
+      "name": "select_component",
+      "value": "选择组件"
+    },
+    {
+      "name": "no_more_components",
+      "value": "没有更多组件可添加"
+    },
+    {
+      "name": "properties",
+      "value": "属性"
+    },
+    {
+      "name": "background",
+      "value": "背景"
+    },
+    {
+      "name": "undo_changes",
+      "value": "撤销更改"
+    },
+    {
+      "name": "reset_default",
+      "value": "重置默认"
+    },
+    {
+      "name": "save_and_exit",
+      "value": "保存并退出"
+    },
+    {
+      "name": "exit_no_save",
+      "value": "退出不保存"
+    },
+    {
+      "name": "layout_name",
+      "value": "布局名称"
+    },
+    {
+      "name": "layout_name_placeholder",
+      "value": "输入布局名称"
+    },
+    {
+      "name": "orientation",
+      "value": "方向"
+    },
+    {
+      "name": "follow_system",
+      "value": "跟随系统"
+    },
+    {
+      "name": "portrait",
+      "value": "竖屏"
+    },
+    {
+      "name": "landscape",
+      "value": "横屏"
+    },
+    {
+      "name": "use_default_opacity",
+      "value": "使用默认透明度"
+    },
+    {
+      "name": "opacity",
+      "value": "透明度"
+    },
+    {
+      "name": "size",
+      "value": "大小"
+    },
+    {
+      "name": "import_from_rom_not_impl",
+      "value": "从 ROM 列表导入暂未实现"
+    },
+    {
+      "name": "game_settings",
+      "value": "游戏设置"
+    },
+    {
+      "name": "start_game",
+      "value": "开始游戏"
+    },
+    {
+      "name": "config_tab",
+      "value": "配置"
+    },
+    {
+      "name": "rom_display_name",
+      "value": "ROM 显示名称"
+    },
+    {
+      "name": "boot_system",
+      "value": "启动系统"
+    },
+    {
+      "name": "boot_system_desc",
+      "value": "默认：跟随全局自定义 BIOS 配置；DS/DSi：优先使用真实 BIOS 运行该游戏"
+    },
+    {
+      "name": "dsiware_fixed_dsi",
+      "value": "DSiWare 游戏固定使用 DSi 系统"
+    },
+    {
+      "name": "controller_layout",
+      "value": "控制器布局"
+    },
+    {
+      "name": "gba_slot",
+      "value": "GBA 插槽"
+    },
+    {
+      "name": "gba_rom_path",
+      "value": "GBA ROM 路径"
+    },
+    {
+      "name": "gba_save_path",
+      "value": "GBA 存档路径"
+    },
+    {
+      "name": "opt_default",
+      "value": "默认"
+    },
+    {
+      "name": "opt_blow_short",
+      "value": "吹气"
+    },
+    {
+      "name": "opt_device_mic_short",
+      "value": "设备麦克风"
+    },
+    {
+      "name": "opt_memory_expansion",
+      "value": "内存扩展"
+    },
+    {
+      "name": "login_ra_view",
+      "value": "登录 RetroAchievements 以查看此游戏的成就"
+    },
+    {
+      "name": "login_ra_button",
+      "value": "登录 RETROACHIEVEMENTS"
+    },
+    {
+      "name": "no_achievements_game",
+      "value": "此游戏没有可用的成就"
+    },
+    {
+      "name": "login_ra_error",
+      "value": "登录 RetroAchievements 时出错"
+    },
+    {
+      "name": "load_achievements_error",
+      "value": "加载成就数据时出错"
+    },
+    {
+      "name": "retry",
+      "value": "重试"
+    },
+    {
+      "name": "points",
+      "value": "分"
+    },
+    {
+      "name": "reset_name",
+      "value": "重置"
+    },
+    {
+      "name": "download_dir_not_init_full",
+      "value": "下载目录未初始化，请先在主页完成初始化"
+    },
+    {
+      "name": "nand_missing",
+      "value": "DSi NAND 文件缺失，请将 nand.bin 放入 DSi BIOS 目录"
+    },
+    {
+      "name": "bios7_missing",
+      "value": "DSi BIOS 文件缺失，请将 bios7.bin 放入 DSi BIOS 目录"
+    },
+    {
+      "name": "nand_open_failed",
+      "value": "NAND 文件打开失败"
+    },
+    {
+      "name": "nand_mount_failed",
+      "value": "NAND 挂载失败"
+    },
+    {
+      "name": "nand_not_open",
+      "value": "NAND 未打开"
+    },
+    {
+      "name": "file_open_failed",
+      "value": "文件打开失败"
+    },
+    {
+      "name": "not_dsiware",
+      "value": "不是 DSiWare 标题"
+    },
+    {
+      "name": "title_exists",
+      "value": "标题已导入"
+    },
+    {
+      "name": "install_failed",
+      "value": "安装失败"
+    },
+    {
+      "name": "init_failed",
+      "value": "模拟器初始化失败"
+    },
+    {
+      "name": "init_not_ready",
+      "value": "模拟器未初始化，无法启动游戏"
+    },
+    {
+      "name": "init_not_ready_short",
+      "value": "模拟器未初始化"
+    },
+    {
+      "name": "load_game",
+      "value": "载入游戏"
+    },
+    {
+      "name": "clear_history",
+      "value": "清除记录"
+    },
+    {
+      "name": "no_recent_games",
+      "value": "暂无最近游玩的游戏"
+    },
+    {
+      "name": "tap_load_game",
+      "value": "点击下方按钮载入游戏开始游玩"
+    },
+    {
+      "name": "need_init_dir",
+      "value": "需要初始化游戏目录"
+    },
+    {
+      "name": "init_dir_desc",
+      "value": "将在 Download 目录下创建应用专属文件夹"
+    },
+    {
+      "name": "init_dir_button",
+      "value": "初始化游戏目录"
+    },
+    {
+      "name": "initializing",
+      "value": "初始化中..."
+    },
+    {
+      "name": "scanning_games",
+      "value": "扫描游戏中..."
+    },
+    {
+      "name": "game_dir",
+      "value": "游戏目录"
+    },
+    {
+      "name": "refresh",
+      "value": "刷新"
+    },
+    {
+      "name": "upload",
+      "value": "上传"
+    },
+    {
+      "name": "game_dir_empty",
+      "value": "游戏目录为空"
+    },
+    {
+      "name": "upload_hint",
+      "value": "点击「上传」通过浏览器上传游戏文件"
+    },
+    {
+      "name": "search_games",
+      "value": "搜索游戏..."
+    },
+    {
+      "name": "launch_firmware",
+      "value": "启动固件"
+    },
+    {
+      "name": "recent_games_tab",
+      "value": "最近的游戏"
+    },
+    {
+      "name": "all_games_tab",
+      "value": "所有游戏"
+    },
+    {
+      "name": "how_to_get_games",
+      "value": "如何获取游戏？"
+    },
+    {
+      "name": "what_is_nds",
+      "value": "什么是 NDS 游戏？"
+    },
+    {
+      "name": "nds_desc",
+      "value": "NDS 游戏是为任天堂 DS（Nintendo DS）掌机开发的游戏。它们通常以卡带形式销售。要在模拟器中使用这些游戏，我们需要将它们转换为 ROM 文件格式。"
+    },
+    {
+      "name": "game_file_formats",
+      "value": "游戏文件格式"
+    },
+    {
+      "name": "nds_file_desc",
+      "value": "• NDS 文件：Nintendo DS 游戏的 ROM 文件"
+    },
+    {
+      "name": "gba_file_desc",
+      "value": "• GBA 文件：Game Boy Advance 游戏（可在 Slot-2 中使用）"
+    },
+    {
+      "name": "zip_file_desc",
+      "value": "• ZIP/7Z 文件：压缩的游戏文件，节省存储空间"
+    },
+    {
+      "name": "how_to_get_files",
+      "value": "如何获取游戏文件？"
+    },
+    {
+      "name": "dump_cartridge",
+      "value": "• 从您拥有的 NDS 卡带制作 ROM 文件（需要烧录卡或专用设备）"
+    },
+    {
+      "name": "buy_digital",
+      "value": "• 从合法渠道购买数字版游戏"
+    },
+    {
+      "name": "how_to_import",
+      "value": "如何导入游戏？"
+    },
+    {
+      "name": "import_from_storage",
+      "value": "• 从存储导入：点击「载入游戏」按钮，选择设备存储中的游戏文件"
+    },
+    {
+      "name": "copy_to_dir",
+      "value": "• 复制到游戏目录：将游戏文件复制到「下载」目录下的应用文件夹中"
+    },
+    {
+      "name": "first_run_hint",
+      "value": "提示：首次运行游戏时，会解析游戏信息并显示图标，加载可能需要几秒钟"
+    },
+    {
+      "name": "important_notice",
+      "value": "重要提示"
+    },
+    {
+      "name": "legal_games_only",
+      "value": "• 请仅使用您合法拥有的游戏"
+    },
+    {
+      "name": "no_piracy",
+      "value": "• 不要下载或分享盗版游戏"
+    },
+    {
+      "name": "support_devs",
+      "value": "• 支持游戏开发者，购买正版游戏"
+    },
+    {
+      "name": "clear_history_confirm",
+      "value": "确定要清除所有最近游玩的游戏记录吗？"
+    },
+    {
+      "name": "clear_history_ok",
+      "value": "确定清除"
+    },
+    {
+      "name": "upload_file",
+      "value": "上传文件"
+    },
+    {
+      "name": "server_starting",
+      "value": "启动中..."
+    },
+    {
+      "name": "upload_browser_hint",
+      "value": "在同一网络的浏览器中访问："
+    },
+    {
+      "name": "server_start_failed",
+      "value": "启动失败，请检查网络"
+    },
+    {
+      "name": "i_understand",
+      "value": "我知道了"
+    },
+    {
+      "name": "no_rom_path",
+      "value": "未提供 ROM 路径"
+    },
+    {
+      "name": "xcomponent_failed",
+      "value": "XComponent 注册失败"
+    },
+    {
+      "name": "nds_load_failed",
+      "value": "NDS ROM 加载失败"
+    },
+    {
+      "name": "rom_load_failed",
+      "value": "ROM 加载失败"
+    },
+    {
+      "name": "hardcore_no_rewind",
+      "value": "硬核模式下无法使用倒带"
+    },
+    {
+      "name": "rewind_not_enabled",
+      "value": "倒带功能未启用，请在设置中开启"
+    },
+    {
+      "name": "no_rewind_snapshots",
+      "value": "没有可用的倒带快照"
+    },
+    {
+      "name": "hardcore_no_savestate",
+      "value": "硬核模式下无法使用即时存档"
+    },
+    {
+      "name": "slot_empty",
+      "value": "槽位为空"
+    },
+    {
+      "name": "firmware_no_savestate",
+      "value": "固件模式下无法使用即时存档"
+    },
+    {
+      "name": "quick_save_ok",
+      "value": "快速保存成功"
+    },
+    {
+      "name": "quick_save_fail",
+      "value": "快速保存失败"
+    },
+    {
+      "name": "quick_load_ok",
+      "value": "快速加载成功"
+    },
+    {
+      "name": "quick_load_fail",
+      "value": "快速加载失败"
+    },
+    {
+      "name": "dsi_init_failed",
+      "value": "DSi 模式初始化失败，请检查 BIOS/NAND 文件"
+    },
+    {
+      "name": "emu_init_failed",
+      "value": "模拟器初始化失败，请检查 BIOS 文件"
+    },
+    {
+      "name": "download_dir_bios_ds",
+      "value": "下载目录/bios/DS/"
+    },
+    {
+      "name": "download_dir_bios_dsi",
+      "value": "下载目录/bios/DSi/"
+    },
+    {
+      "name": "dsi_firmware_required",
+      "value": "启动 DSi 固件需要以下文件：\n• bios9.bin（DSi ARM9 BIOS）\n• bios7.bin（DSi ARM7 BIOS）\n• firmware.bin（DSi 固件）\n• nand.bin（DSi NAND 镜像）\n\n"
+    },
+    {
+      "name": "ds_firmware_required",
+      "value": "启动 DS 固件需要以下文件：\n• bios9.bin（ARM9 BIOS，4KB）\n• bios7.bin（ARM7 BIOS，16KB）\n• firmware.bin（DS 固件，256KB/512KB）\n\n"
+    },
+    {
+      "name": "dsi_bios_hint",
+      "value": "\n\n提示：这些文件需要从真实 DSi 主机中导出，可通过 Unlaunch 等工具获取。请在「设置 → 自定义 BIOS」中确认路径配置正确。"
+    },
+    {
+      "name": "ds_bios_hint",
+      "value": "\n\n提示：这些文件需要从真实 DS 主机中导出。请在「设置 → 自定义 BIOS」中确认路径配置正确。"
+    },
+    {
+      "name": "dsi_boot_fail_detail",
+      "value": "可能的原因：\n• BIOS 或固件文件损坏/版本不匹配\n• nand.bin 文件缺失或无效\n• 文件大小不正确\n\nDSi 模式所需文件：\n"
+    },
+    {
+      "name": "dsi_boot_fail_files",
+      "value": "• bios9.bin（DSi ARM9 BIOS）\n• bios7.bin（DSi ARM7 BIOS）\n• firmware.bin（DSi 固件）\n• nand.bin（DSi NAND 镜像）\n\n"
+    },
+    {
+      "name": "ds_boot_fail_detail",
+      "value": "可能的原因：\n• BIOS 或固件文件损坏/版本不匹配\n• 文件大小不正确（bios9 应为 4KB，bios7 应为 16KB）\n• firmware.bin 不是有效的 NDS 固件转储\n\nDS 模式所需文件：\n"
+    },
+    {
+      "name": "ds_boot_fail_files",
+      "value": "• bios9.bin（ARM9 BIOS，4KB）\n• bios7.bin（ARM7 BIOS，16KB）\n• firmware.bin（DS 固件，256KB/512KB）\n\n"
+    },
+    {
+      "name": "suggest_reexport_dsi",
+      "value": "\n\n建议：重新导出 BIOS 文件，或在「设置 → 自定义 BIOS」中检查路径。"
+    },
+    {
+      "name": "suggest_reexport_ds",
+      "value": "\n\n建议：重新导出 BIOS 文件，或在「设置 → 自定义 BIOS」中检查路径。"
+    },
+    {
+      "name": "check_files_placement",
+      "value": "请检查相关文件是否正确放置"
+    },
+    {
+      "name": "go_to_settings",
+      "value": "前往设置"
+    },
+    {
+      "name": "rewind_ok",
+      "value": "倒带成功"
+    },
+    {
+      "name": "rewind_fail",
+      "value": "倒带失败"
+    },
+    {
+      "name": "slot_save_ok",
+      "value": "槽位 ${index} 保存成功"
+    },
+    {
+      "name": "slot_save_fail",
+      "value": "槽位 ${index} 保存失败"
+    },
+    {
+      "name": "slot_load_ok",
+      "value": "槽位 ${index} 加载成功"
+    },
+    {
+      "name": "slot_load_fail",
+      "value": "槽位 ${index} 加载失败"
+    },
+    {
+      "name": "slot_deleted",
+      "value": "槽位 ${index} 已删除"
+    },
+    {
+      "name": "slot_delete_fail",
+      "value": "槽位 ${index} 删除失败"
+    },
+    {
+      "name": "rewind",
+      "value": "倒带"
+    },
+    {
+      "name": "no_rewind_states",
+      "value": "没有可用的倒带快照"
+    },
+    {
+      "name": "select_rewind_point",
+      "value": "选择要恢复的时间点"
+    },
+    {
+      "name": "screen_top",
+      "value": "上"
+    },
+    {
+      "name": "screen_bottom",
+      "value": "下"
+    },
+    {
+      "name": "empty",
+      "value": "空"
+    },
+    {
+      "name": "mac_format_hint",
+      "value": "格式: XX:XX:XX:XX:XX:XX"
+    },
+    {
+      "name": "month",
+      "value": "月份"
+    },
+    {
+      "name": "date",
+      "value": "日期"
+    },
+    {
+      "name": "month_1",
+      "value": "一月"
+    },
+    {
+      "name": "month_2",
+      "value": "二月"
+    },
+    {
+      "name": "month_3",
+      "value": "三月"
+    },
+    {
+      "name": "month_4",
+      "value": "四月"
+    },
+    {
+      "name": "month_5",
+      "value": "五月"
+    },
+    {
+      "name": "month_6",
+      "value": "六月"
+    },
+    {
+      "name": "month_7",
+      "value": "七月"
+    },
+    {
+      "name": "month_8",
+      "value": "八月"
+    },
+    {
+      "name": "month_9",
+      "value": "九月"
+    },
+    {
+      "name": "month_10",
+      "value": "十月"
+    },
+    {
+      "name": "month_11",
+      "value": "十一月"
+    },
+    {
+      "name": "month_12",
+      "value": "十二月"
+    },
+    {
+      "name": "page_sound",
+      "value": "声音"
+    },
+    {
+      "name": "page_system",
+      "value": "系统"
+    },
+    {
+      "name": "page_firmware",
+      "value": "内部固件设置"
+    },
+    {
+      "name": "page_about",
+      "value": "关于"
+    },
+    {
+      "name": "page_save_files",
+      "value": "文件管理"
+    },
+    {
+      "name": "page_achievements",
+      "value": "成就系统"
+    },
+    {
+      "name": "page_key_mapping",
+      "value": "按键映射"
+    },
+    {
+      "name": "not_mapped",
+      "value": "未映射"
+    },
+    {
+      "name": "press_any_key",
+      "value": "按下任意按键进行绑定"
+    },
+    {
+      "name": "waiting_input",
+      "value": "等待输入..."
+    },
+    {
+      "name": "push_any_stick",
+      "value": "推动任意摇杆轴进行绑定"
+    },
+    {
+      "name": "confirm_backup",
+      "value": "确认备份"
+    },
+    {
+      "name": "confirm_backup_msg",
+      "value": "确定要备份当前的输入布局吗？"
+    },
+    {
+      "name": "confirm_restore",
+      "value": "确认恢复"
+    },
+    {
+      "name": "confirm_restore_msg",
+      "value": "确定要从文件恢复输入布局吗？\n当前布局将被覆盖。"
+    },
+    {
+      "name": "page_login_ra",
+      "value": "登录 RetroAchievements"
+    },
+    {
+      "name": "dir_not_set_toast",
+      "value": "目录未设置"
+    },
+    {
+      "name": "page_general",
+      "value": "通用"
+    },
+    {
+      "name": "page_input",
+      "value": "控制"
+    },
+    {
+      "name": "page_video",
+      "value": "图形"
+    },
+    {
+      "name": "page_rom",
+      "value": "ROM"
+    },
+    {
+      "name": "page_rewind",
+      "value": "回放设置"
+    },
+    {
+      "name": "about_rewind",
+      "value": "关于回放功能"
+    },
+    {
+      "name": "rewind_desc",
+      "value": "回放功能允许您在游戏过程中回退到之前的状态。启用此功能会定期保存游戏状态快照，占用额外的内存。"
+    },
+    {
+      "name": "estimated_memory",
+      "value": "预估内存使用"
+    },
+    {
+      "name": "high_memory_warning",
+      "value": "内存使用较高，可能影响设备性能"
+    },
+    {
+      "name": "mac_empty",
+      "value": "请输入 MAC 地址"
+    },
+    {
+      "name": "mac_invalid",
+      "value": "格式无效，请使用 XX:XX:XX:XX:XX:XX 格式"
+    },
+    {
+      "name": "random_generate",
+      "value": "随机生成"
+    },
+    {
+      "name": "reset_to_default",
+      "value": "重置为默认"
+    },
+    {
+      "name": "bg_image",
+      "value": "背景图片"
+    },
+    {
+      "name": "display_mode",
+      "value": "显示模式"
+    },
+    {
+      "name": "bg_manager",
+      "value": "背景管理"
+    },
+    {
+      "name": "bg_none",
+      "value": "无"
+    },
+    {
+      "name": "bg_theme_color",
+      "value": "系统主题色"
+    },
+    {
+      "name": "bg_name",
+      "value": "背景名称"
+    },
+    {
+      "name": "delete_layout",
+      "value": "删除布局"
+    },
+    {
+      "name": "backup",
+      "value": "备份"
+    },
+    {
+      "name": "restore",
+      "value": "恢复"
+    },
+    {
+      "name": "logged_in_label",
+      "value": "已登录"
+    },
+    {
+      "name": "backup_success",
+      "value": "备份成功"
+    },
+    {
+      "name": "backup_success_msg",
+      "value": "内部布局已成功备份到所选目录"
+    },
+    {
+      "name": "restore_success",
+      "value": "恢复成功"
+    },
+    {
+      "name": "restore_success_msg",
+      "value": "内部布局已成功恢复"
+    },
+    {
+      "name": "settings_backup_ok",
+      "value": "设置已成功备份"
+    },
+    {
+      "name": "settings_restore_ok",
+      "value": "已成功恢复 ${count} 项设置"
+    },
+    {
+      "name": "unknown_error",
+      "value": "未知错误"
+    },
+    {
+      "name": "reset_key_mapping",
+      "value": "重置按键映射"
+    },
+    {
+      "name": "reset_key_mapping_msg",
+      "value": "确定要将所有按键映射重置为默认吗？"
+    },
+    {
+      "name": "rom_dir_not_set_toast",
+      "value": "ROM 目录未设置"
+    },
+    {
+      "name": "clear_cache_confirm_msg",
+      "value": "确定要清除所有 ROM 缓存吗？\n\n当前缓存大小: ${size}"
+    },
+    {
+      "name": "renderer_restart_toast",
+      "value": "渲染器更改需要重启应用才能生效"
+    },
+    {
+      "name": "file_transfer_done",
+      "value": "文件传输完成: ${name} (${size})"
+    },
+    {
+      "name": "context_not_init",
+      "value": "上下文未初始化"
+    },
+    {
+      "name": "dir_path_empty",
+      "value": "目录路径为空"
+    },
+    {
+      "name": "user_selected_file",
+      "value": "用户选择了文件"
+    },
+    {
+      "name": "dir_opened",
+      "value": "已打开目录"
+    },
+    {
+      "name": "upload_failed_generic",
+      "value": "上传失败。"
+    },
+    {
+      "name": "section_basic_buttons",
+      "value": "基本按钮"
+    },
+    {
+      "name": "section_emu_controls",
+      "value": "模拟控制"
+    },
+    {
+      "name": "section_sticks",
+      "value": "摇杆"
+    },
+    {
+      "name": "no_search_results",
+      "value": "未找到匹配「${query}」的游戏"
+    },
+    {
+      "name": "map_key",
+      "value": "映射 ${name}"
+    },
+    {
+      "name": "select_target",
+      "value": "选择目标: ${name}"
+    },
+    {
+      "name": "target_nds",
+      "value": "NDS"
+    },
+    {
+      "name": "target_emu",
+      "value": "模拟"
+    },
+    {
+      "name": "enable_rewind",
+      "value": "启用回放"
+    },
+    {
+      "name": "rewind_period",
+      "value": "回放周期"
+    },
+    {
+      "name": "dpad_up",
+      "value": "方向键：上"
+    },
+    {
+      "name": "dpad_down",
+      "value": "方向键：下"
+    },
+    {
+      "name": "dpad_left",
+      "value": "方向键：左"
+    },
+    {
+      "name": "dpad_right",
+      "value": "方向键：右"
+    },
+    {
+      "name": "action_pause",
+      "value": "暂停"
+    },
+    {
+      "name": "action_fast_forward",
+      "value": "快进"
+    },
+    {
+      "name": "action_toggle_lid",
+      "value": "翻盖"
+    },
+    {
+      "name": "action_mic",
+      "value": "麦克风"
+    },
+    {
+      "name": "action_reset",
+      "value": "重置"
+    },
+    {
+      "name": "action_swap_screens",
+      "value": "交换屏幕"
+    },
+    {
+      "name": "action_quick_save",
+      "value": "快速存档"
+    },
+    {
+      "name": "action_quick_load",
+      "value": "快速读档"
+    },
+    {
+      "name": "action_rewind",
+      "value": "倒带"
+    },
+    {
+      "name": "action_toggle_soft",
+      "value": "触控按钮"
+    },
+    {
+      "name": "stick_ls_up",
+      "value": "左摇杆：上"
+    },
+    {
+      "name": "stick_ls_down",
+      "value": "左摇杆：下"
+    },
+    {
+      "name": "stick_ls_left",
+      "value": "左摇杆：左"
+    },
+    {
+      "name": "stick_ls_right",
+      "value": "左摇杆：右"
+    },
+    {
+      "name": "stick_rs_up",
+      "value": "右摇杆：上"
+    },
+    {
+      "name": "stick_rs_down",
+      "value": "右摇杆：下"
+    },
+    {
+      "name": "stick_rs_left",
+      "value": "右摇杆：左"
+    },
+    {
+      "name": "stick_rs_right",
+      "value": "右摇杆：右"
+    },
+    {
+      "name": "dir_up",
+      "value": "上"
+    },
+    {
+      "name": "dir_down",
+      "value": "下"
+    },
+    {
+      "name": "dir_left",
+      "value": "左"
+    },
+    {
+      "name": "dir_right",
+      "value": "右"
+    },
+    {
+      "name": "default_layout_name",
+      "value": "默认布局"
+    },
+    {
+      "name": "preview_portrait",
+      "value": "竖屏"
+    },
+    {
+      "name": "preview_landscape",
+      "value": "横屏"
+    },
+    {
+      "name": "lang_zh",
+      "value": "中文"
+    },
+    {
+      "name": "lang_en",
+      "value": "English"
+    },
+    {
+      "name": "enable_sound_desc",
+      "value": "开启或关闭模拟器声音输出"
+    },
+    {
+      "name": "audio_quality_page_desc",
+      "value": "影响声音平滑度，高质量需更多性能"
+    },
+    {
+      "name": "bitrate_desc",
+      "value": "选择音频比特率"
+    },
+    {
+      "name": "audio_latency_page_desc",
+      "value": "选择音频延迟级别"
+    },
+    {
+      "name": "mic_source_desc",
+      "value": "选择麦克风输入源"
+    },
+    {
+      "name": "sfx_desc",
+      "value": "虚拟按键触摸时播放音效"
+    },
+    {
+      "name": "bgm_desc_full",
+      "value": "在应用主界面播放背景音乐，进入游戏时自动暂停"
+    },
+    {
+      "name": "renderer_desc",
+      "value": "选择图形渲染方式"
+    },
+    {
+      "name": "resolution_desc",
+      "value": "更高分辨率需要更多性能"
+    },
+    {
+      "name": "threaded_rendering_page_desc",
+      "value": "使用多线程提升渲染性能"
+    },
+    {
+      "name": "filter_desc",
+      "value": "选择视频滤镜效果"
+    },
+    {
+      "name": "fps_counter_desc",
+      "value": "选择 FPS 计数器的显示位置"
+    },
+    {
+      "name": "camera_source_desc",
+      "value": "选择 DSi 相机的输入源"
+    },
+    {
+      "name": "camera_image_page_desc",
+      "value": "选择用作相机输入的静态图片"
+    },
+    {
+      "name": "default_tab_desc",
+      "value": "启动时默认显示的游戏列表页面"
+    },
+    {
+      "name": "game_list_view_desc",
+      "value": "首页游戏列表的显示方式"
+    },
+    {
+      "name": "fast_forward_desc",
+      "value": "设置快进时的最大速度倍率"
+    },
+    {
+      "name": "rewind_settings_desc_enabled",
+      "value": "已启用"
+    },
+    {
+      "name": "rewind_settings_desc_disabled",
+      "value": "已禁用"
+    },
+    {
+      "name": "internal_firmware_page_desc",
+      "value": "配置模拟器的内部固件参数"
+    },
+    {
+      "name": "custom_bios_page_desc",
+      "value": "使用自定义的 BIOS 和固件文件"
+    },
+    {
+      "name": "enable_jit_desc",
+      "value": "启用即时编译以提高性能"
+    },
+    {
+      "name": "dsiware_page_desc",
+      "value": "DSiWare 标题导入、导出、删除"
+    },
+    {
+      "name": "key_mapping_page_desc",
+      "value": "配置物理按键和手柄按钮映射"
+    },
+    {
+      "name": "layout_manager_page_desc",
+      "value": "管理屏幕按钮布局"
+    },
+    {
+      "name": "soft_input_desc",
+      "value": "控制屏幕按钮的显示方式"
+    },
+    {
+      "name": "haptic_desc",
+      "value": "按下按钮时提供振动反馈"
+    },
+    {
+      "name": "icon_scaling_desc",
+      "value": "游戏列表中图标的显示效果"
+    },
+    {
+      "name": "rom_cache_desc",
+      "value": "设置 ROM 缓存的最大占用空间"
+    },
+    {
+      "name": "slot_count_desc",
+      "value": "每个游戏可用的即时存档槽位数"
+    },
+    {
+      "name": "section_rewind_func",
+      "value": "回放功能"
+    },
+    {
+      "name": "section_rewind_params",
+      "value": "回放参数"
+    },
+    {
+      "name": "enable_rewind_desc",
+      "value": "允许在游戏中回退到之前的状态"
+    },
+    {
+      "name": "rewind_period_desc",
+      "value": "每隔多少秒保存一次状态"
+    },
+    {
+      "name": "rewind_window",
+      "value": "回放长度"
+    },
+    {
+      "name": "rewind_window_desc",
+      "value": "可以回退的最大时间范围"
+    },
+    {
+      "name": "not_enabled",
+      "value": "未启用"
+    },
+    {
+      "name": "approx_mb",
+      "value": "约 ${value} MB"
+    },
+    {
+      "name": "saved_frames",
+      "value": "保存帧数: ${count} 帧"
+    },
+    {
+      "name": "min_sec_format",
+      "value": "${m}分${s}秒"
+    },
+    {
+      "name": "axis_already_bound",
+      "value": "该轴已绑定"
+    },
+    {
+      "name": "title_count_fmt",
+      "value": "${count}个标题"
+    },
+    {
+      "name": "day_fmt",
+      "value": "${day}日"
+    },
+    {
+      "name": "date_month_day_fmt",
+      "value": "${month} ${day}日"
+    },
+    {
+      "name": "seconds_ago_fmt",
+      "value": "-${seconds}秒"
+    },
+    {
+      "name": "minutes_seconds_ago_fmt",
+      "value": "-${m}分${s}秒"
+    },
+    {
+      "name": "slot_fmt",
+      "value": "槽位 ${index}"
+    },
+    {
+      "name": "version_fmt",
+      "value": "版本 ${version}"
+    },
+    {
+      "name": "place_files_at_fmt",
+      "value": "请将以上文件放置到：\n${path}\n"
+    },
+    {
+      "name": "stored_at_fmt",
+      "value": "存放路径：${path}\n"
+    },
+    {
+      "name": "backup_failed_fmt",
+      "value": "备份失败: ${error}"
+    },
+    {
+      "name": "restore_failed_fmt",
+      "value": "恢复失败: ${error}"
+    },
+    {
+      "name": "clear_cache_failed_fmt",
+      "value": "清除缓存失败: ${error}"
+    },
+    {
+      "name": "open_dir_failed_fmt",
+      "value": "打开目录失败: ${error}"
+    },
+    {
+      "name": "deleted_title_fmt",
+      "value": "已删除 \"${name}\""
+    },
+    {
+      "name": "imported_file_fmt",
+      "value": "已导入 ${name}"
+    },
+    {
+      "name": "exported_file_fmt",
+      "value": "已导出 ${name}"
+    },
+    {
+      "name": "open_nand_failed_fmt",
+      "value": "打开 NAND 失败 (错误码: ${code})"
+    },
+    {
+      "name": "import_failed_fmt",
+      "value": "导入失败 (错误码: ${code})"
+    },
+    {
+      "name": "missing_files_fmt",
+      "value": "缺失: ${files}"
+    },
+    {
+      "name": "invalid_size_files_fmt",
+      "value": "大小不正确: ${files}"
+    },
+    {
+      "name": "clear_cache_confirm_fmt",
+      "value": "确定要清除所有 ROM 缓存吗？\n\n当前缓存大小: ${size}"
+    },
+    {
+      "name": "current_cache_size_display_fmt",
+      "value": "当前缓存大小: ${size}"
+    },
+    {
+      "name": "hardcore_mode_label",
+      "value": " (硬核)"
+    },
+    {
+      "name": "normal_mode_label",
+      "value": " (普通)"
+    },
+    {
+      "name": "import_file_fmt",
+      "value": "导入 ${name}"
+    },
+    {
+      "name": "export_file_fmt",
+      "value": "导出 ${name}"
+    },
+    {
+      "name": "file_missing_fmt",
+      "value": "❌ ${name}: 缺失"
+    },
+    {
+      "name": "file_invalid_size_fmt",
+      "value": "⚠️ ${name}: 大小不正确"
+    },
+    {
+      "name": "file_present_fmt",
+      "value": "✅ ${name}"
+    },
+    {
+      "name": "seconds_value_fmt",
+      "value": "${value} 秒"
+    },
+    {
+      "name": "minutes_value_fmt",
+      "value": "${value} 分钟"
+    },
+    {
+      "name": "game_count_fmt",
+      "value": "${count} 个游戏"
+    },
+    {
+      "name": "init_exception_fmt",
+      "value": "初始化异常: ${error}"
+    },
+    {
+      "name": "file_select_failed_fmt",
+      "value": "选择文件失败: ${error}"
+    },
+    {
+      "name": "launch_game_failed_fmt",
+      "value": "启动游戏失败: ${error}"
+    },
+    {
+      "name": "navigate_failed_fmt",
+      "value": "导航失败: ${error}"
+    },
+    {
+      "name": "firmware_init_failed_fmt",
+      "value": "${console} 固件启动初始化失败"
+    },
+    {
+      "name": "firmware_boot_failed_fmt",
+      "value": "${console} 固件启动失败"
+    },
+    {
+      "name": "ra_achievement_unlocked_fmt",
+      "value": "🏆 ${title} (${points}分)\n${desc}"
+    },
+    {
+      "name": "ra_achievement_unlocked_id_fmt",
+      "value": "🏆 成就已解锁 #${id}"
+    },
+    {
+      "name": "ra_challenge_activated_fmt",
+      "value": "⚡ 挑战激活: ${title}"
+    },
+    {
+      "name": "ra_progress_fmt",
+      "value": "📈 ${title}\n进度: ${progress}"
+    },
+    {
+      "name": "ra_leaderboard_submitted_fmt",
+      "value": "📊 ${title}\n分数已提交"
+    },
+    {
+      "name": "ra_leaderboard_submitted_id_fmt",
+      "value": "📊 排行榜已提交 #${id}"
+    },
+    {
+      "name": "ra_leaderboard_started_fmt",
+      "value": "📊 ${title}\n挑战开始"
+    },
+    {
+      "name": "ra_leaderboard_started_generic",
+      "value": "📊 排行榜挑战开始"
+    },
+    {
+      "name": "ra_leaderboard_current_fmt",
+      "value": "📊 ${title}\n当前: ${value}"
+    },
+    {
+      "name": "ra_leaderboard_cancelled_fmt",
+      "value": "📊 ${title}\n挑战取消"
+    },
+    {
+      "name": "about_privacy_policy",
+      "value": "隐私政策"
+    },
+    {
+      "name": "about_user_agreement",
+      "value": "用户协议"
+    },
+    {
+      "name": "about_source_code",
+      "value": "查看源码"
+    },
+    {
+      "name": "about_contact_email",
+      "value": "联系邮箱"
+    },
+    {
+      "name": "about_share",
+      "value": "分享给好友"
+    },
+    {
+      "name": "about_share_text",
+      "value": "推荐一款 NDS 模拟器，快来试试！\nhttps://appgallery.huawei.com/app/detail?id=app.superedu.nds&channelId=SHARE&source=appshare"
+    },
+    {
+      "name": "fw_section_user_info",
+      "value": "用户信息"
+    },
+    {
+      "name": "fw_nickname",
+      "value": "昵称"
+    },
+    {
+      "name": "fw_nickname_desc",
+      "value": "在DS系统中显示的用户名"
+    },
+    {
+      "name": "fw_message",
+      "value": "消息"
+    },
+    {
+      "name": "fw_message_desc",
+      "value": "在DS系统中显示的个人消息"
+    },
+    {
+      "name": "fw_language",
+      "value": "语言"
+    },
+    {
+      "name": "fw_language_desc",
+      "value": "选择DS系统的显示语言"
+    },
+    {
+      "name": "fw_section_personalize",
+      "value": "个性化"
+    },
+    {
+      "name": "fw_fav_color",
+      "value": "喜欢的颜色"
+    },
+    {
+      "name": "fw_fav_color_desc",
+      "value": "选择DS系统的主题颜色"
+    },
+    {
+      "name": "fw_birthday",
+      "value": "生日"
+    },
+    {
+      "name": "fw_birthday_desc",
+      "value": "设置DS系统中的生日日期"
+    },
+    {
+      "name": "fw_section_network",
+      "value": "网络"
+    },
+    {
+      "name": "fw_random_mac",
+      "value": "随机 MAC 地址"
+    },
+    {
+      "name": "fw_random_mac_desc",
+      "value": "启用后每次启动时生成随机 MAC 地址"
+    },
+    {
+      "name": "fw_mac_address",
+      "value": "MAC地址"
+    },
+    {
+      "name": "fw_mac_address_desc",
+      "value": "自定义DS系统的MAC地址"
+    },
+    {
+      "name": "ra_section_account",
+      "value": "账户"
+    },
+    {
+      "name": "ra_login",
+      "value": "登录"
+    },
+    {
+      "name": "ra_login_desc",
+      "value": "登录 RetroAchievements 账户以追踪成就"
+    },
+    {
+      "name": "ra_section_features",
+      "value": "功能"
+    },
+    {
+      "name": "ra_hardcore_mode",
+      "value": "硬核模式"
+    },
+    {
+      "name": "ra_hardcore_mode_desc",
+      "value": "启用硬核模式以获得更高的成就分数（禁用即时存档和金手指）"
+    },
+    {
+      "name": "ra_rich_presence",
+      "value": "丰富状态"
+    },
+    {
+      "name": "ra_rich_presence_desc_hardcore",
+      "value": "硬核模式下丰富状态始终开启"
+    },
+    {
+      "name": "ra_rich_presence_desc",
+      "value": "在 RetroAchievements 上显示当前游戏状态"
+    },
+    {
+      "name": "ra_section_indicators",
+      "value": "指示器"
+    },
+    {
+      "name": "ra_challenge_indicator",
+      "value": "活跃挑战指示器"
+    },
+    {
+      "name": "ra_challenge_indicator_desc",
+      "value": "在游戏中显示当前活跃的挑战"
+    },
+    {
+      "name": "ra_progress_indicator",
+      "value": "进度指示器"
+    },
+    {
+      "name": "ra_progress_indicator_desc",
+      "value": "在游戏中显示成就进度"
+    },
+    {
+      "name": "ra_leaderboard_indicator",
+      "value": "排行榜指示器"
+    },
+    {
+      "name": "ra_leaderboard_indicator_desc",
+      "value": "在游戏中显示排行榜信息"
+    },
+    {
+      "name": "ra_enter_username",
+      "value": "请输入用户名"
+    },
+    {
+      "name": "ra_enter_password",
+      "value": "请输入密码"
+    },
+    {
+      "name": "ra_login_failed_default",
+      "value": "登录失败，请检查用户名和密码"
+    },
+    {
+      "name": "ra_login_failed_network",
+      "value": "登录失败，请检查网络连接"
+    },
+    {
+      "name": "ra_locked",
+      "value": "未解锁"
+    },
+    {
+      "name": "ra_unlocked",
+      "value": "已解锁"
+    },
+    {
+      "name": "ra_not_logged_in",
+      "value": "未登录 RetroAchievements"
+    },
+    {
+      "name": "ra_game_not_found",
+      "value": "当前游戏未收录成就数据"
+    },
+    {
+      "name": "ra_load_error",
+      "value": "成就数据加载失败"
+    },
+    {
+      "name": "ra_hardcore_active",
+      "value": "硬核模式"
+    },
+    {
+      "name": "ra_go_login",
+      "value": "前往登录"
+    },
+    {
+      "name": "layout_bg_none",
+      "value": "无"
+    },
+    {
+      "name": "layout_bg_theme_color",
+      "value": "系统主题色"
+    },
+    {
+      "name": "layout_bg_selected",
+      "value": "已选择"
+    },
+    {
+      "name": "layout_preview",
+      "value": "预览"
+    },
+    {
+      "name": "layout_delete_confirm_fmt",
+      "value": "确定要删除布局「${name}」吗？"
+    },
+    {
+      "name": "never_played",
+      "value": "从未游玩"
+    },
+    {
+      "name": "today",
+      "value": "今天"
+    },
+    {
+      "name": "yesterday",
+      "value": "昨天"
+    },
+    {
+      "name": "days_ago_fmt",
+      "value": "${days} 天前"
+    },
+    {
+      "name": "setting_key_fmt",
+      "value": " (设置项: ${key})"
+    },
+    {
+      "name": "web_upload_uploaded_fmt",
+      "value": "已上传 ${count} 个文件。"
+    },
+    {
+      "name": "web_upload_selected_fmt",
+      "value": "已选择 ${count} 个文件，共 ${size}。"
+    },
+    {
+      "name": "web_upload_skipped_fmt",
+      "value": "注意：已跳过 ${count} 个文件夹或空文件。只能拖放文件。"
+    },
+    {
+      "name": "web_upload_progress_fmt",
+      "value": "正在上传 ${name}（已完成 ${done}/${total}）"
+    },
+    {
+      "name": "web_upload_err_connection",
+      "value": "上传过程中连接错误。"
+    },
+    {
+      "name": "web_upload_err_bad_request",
+      "value": "请求格式错误。"
+    },
+    {
+      "name": "web_upload_err_disk_full",
+      "value": "目标设备可能磁盘空间不足。"
+    },
+    {
+      "name": "web_upload_err_status_fmt",
+      "value": "上传失败，状态码 ${status}。"
+    },
+    {
+      "name": "web_upload_all_done",
+      "value": "所有文件上传成功。"
+    },
+    {
+      "name": "about_version_fmt",
+      "value": "版本 ${version}"
+    },
+    {
+      "name": "web_upload_title",
+      "value": "文件上传器"
+    },
+    {
+      "name": "web_upload_heading",
+      "value": "🎮 上传文件到 ${device}"
+    },
+    {
+      "name": "web_upload_target_dir",
+      "value": "目标文件夹："
+    },
+    {
+      "name": "web_upload_select_files",
+      "value": "选择单个文件..."
+    },
+    {
+      "name": "web_upload_select_folder",
+      "value": "选择文件夹..."
+    },
+    {
+      "name": "web_upload_reset",
+      "value": "重置"
+    },
+    {
+      "name": "web_upload_drop_hint",
+      "value": "📁 拖放文件到此处或使用上方按钮"
+    },
+    {
+      "name": "web_upload_uploaded_section",
+      "value": "已上传文件："
+    },
+    {
+      "name": "web_upload_start",
+      "value": "开始上传！"
+    },
+    {
+      "name": "web_upload_more_uploaded_fmt",
+      "value": "… 还有 ${count} 个已上传文件未显示"
+    },
+    {
+      "name": "web_upload_more_pending_fmt",
+      "value": "… 还有 ${count} 个待上传文件未显示"
+    },
+    {
+      "name": "web_upload_done_mark",
+      "value": "✓ 已上传"
+    },
+    {
+      "name": "web_upload_files_fmt",
+      "value": "${count} 个文件"
+    },
+    {
+      "name": "web_upload_skipped_check",
+      "value": "已跳过"
+    },
+    {
+      "name": "region_japan",
+      "value": "日本"
+    },
+    {
+      "name": "region_usa",
+      "value": "美国"
+    },
+    {
+      "name": "region_europe",
+      "value": "欧洲"
+    },
+    {
+      "name": "region_germany",
+      "value": "德国"
+    },
+    {
+      "name": "region_france",
+      "value": "法国"
+    },
+    {
+      "name": "region_italy",
+      "value": "意大利"
+    },
+    {
+      "name": "region_spain",
+      "value": "西班牙"
+    },
+    {
+      "name": "region_korea",
+      "value": "韩国"
+    },
+    {
+      "name": "region_china",
+      "value": "中国"
+    },
+    {
+      "name": "region_australia",
+      "value": "澳洲"
+    },
+    {
+      "name": "region_unknown",
+      "value": "未知"
+    },
+    {
+      "name": "theme_platinum_silver",
+      "value": "铂银"
+    },
+    {
+      "name": "theme_graphite_black",
+      "value": "墨黑"
+    },
+    {
+      "name": "theme_turquoise_blue",
+      "value": "海蓝"
+    },
+    {
+      "name": "theme_candy_pink",
+      "value": "甜蜜粉红"
+    },
+    {
+      "name": "theme_red",
+      "value": "红"
+    },
+    {
+      "name": "comp_top_screen",
+      "value": "上屏"
+    },
+    {
+      "name": "comp_bottom_screen",
+      "value": "下屏"
+    },
+    {
+      "name": "comp_dpad",
+      "value": "方向键"
+    },
+    {
+      "name": "comp_hinge",
+      "value": "翻盖"
+    },
+    {
+      "name": "comp_fast_forward",
+      "value": "快进"
+    },
+    {
+      "name": "comp_toggle_soft_input",
+      "value": "触控开关"
+    },
+    {
+      "name": "comp_reset",
+      "value": "重置"
+    },
+    {
+      "name": "comp_pause",
+      "value": "暂停"
+    },
+    {
+      "name": "comp_swap_screens",
+      "value": "交换屏幕"
+    },
+    {
+      "name": "comp_quick_save",
+      "value": "快速存档"
+    },
+    {
+      "name": "comp_quick_load",
+      "value": "快速读档"
+    },
+    {
+      "name": "comp_rewind",
+      "value": "倒带"
+    },
+    {
+      "name": "comp_microphone",
+      "value": "麦克风"
+    },
+    {
+      "name": "comp_more",
+      "value": "更多"
+    },
+    {
+      "name": "bg_mode_stretch",
+      "value": "拉伸填充"
+    },
+    {
+      "name": "bg_mode_fit_center",
+      "value": "适应居中"
+    },
+    {
+      "name": "bg_mode_fit_top",
+      "value": "适应顶部"
+    },
+    {
+      "name": "bg_mode_fit_left",
+      "value": "适应左侧"
+    },
+    {
+      "name": "bg_mode_fit_bottom",
+      "value": "适应底部"
+    },
+    {
+      "name": "bg_mode_fit_right",
+      "value": "适应右侧"
+    },
+    {
+      "name": "err_success",
+      "value": "操作成功"
+    },
+    {
+      "name": "err_prefs_init",
+      "value": "Preferences 初始化失败"
+    },
+    {
+      "name": "err_prefs_read",
+      "value": "读取设置失败"
+    },
+    {
+      "name": "err_prefs_write",
+      "value": "保存设置失败"
+    },
+    {
+      "name": "err_storage_quota",
+      "value": "存储空间不足"
+    },
+    {
+      "name": "err_prefs_flush",
+      "value": "刷新设置失败"
+    },
+    {
+      "name": "err_invalid_type",
+      "value": "无效的值类型"
+    },
+    {
+      "name": "err_out_of_range",
+      "value": "值超出有效范围"
+    },
+    {
+      "name": "err_invalid_format",
+      "value": "格式无效"
+    },
+    {
+      "name": "err_unknown_key",
+      "value": "未知的设置项"
+    },
+    {
+      "name": "err_nickname_long",
+      "value": "昵称不能超过10个字符"
+    },
+    {
+      "name": "err_message_long",
+      "value": "消息不能超过26个字符"
+    },
+    {
+      "name": "err_mac_invalid",
+      "value": "MAC 地址格式无效"
+    },
+    {
+      "name": "err_volume_range",
+      "value": "音量必须在 0-256 之间"
+    },
+    {
+      "name": "err_rewind_period_range",
+      "value": "回放周期必须在 1-60 秒之间"
+    },
+    {
+      "name": "err_rewind_window_range",
+      "value": "回放窗口必须在 10-300 秒之间"
+    },
+    {
+      "name": "err_napi_call",
+      "value": "Native 调用失败"
+    },
+    {
+      "name": "err_native_rejection",
+      "value": "Native 层拒绝了该操作"
+    },
+    {
+      "name": "err_sync_timeout",
+      "value": "同步超时"
+    },
+    {
+      "name": "err_batch_partial",
+      "value": "部分设置同步失败"
+    },
+    {
+      "name": "err_native_not_init",
+      "value": "Native 层未初始化"
+    },
+    {
+      "name": "err_permission_denied",
+      "value": "权限被拒绝"
+    },
+    {
+      "name": "err_file_not_found",
+      "value": "文件未找到"
+    },
+    {
+      "name": "err_file_format",
+      "value": "文件格式无效"
+    },
+    {
+      "name": "err_export",
+      "value": "导出设置失败"
+    },
+    {
+      "name": "err_import",
+      "value": "导入设置失败"
+    },
+    {
+      "name": "err_dir_not_found",
+      "value": "目录不存在"
+    },
+    {
+      "name": "err_dir_create",
+      "value": "创建目录失败"
+    },
+    {
+      "name": "err_bios_missing",
+      "value": "BIOS 文件缺失"
+    },
+    {
+      "name": "err_cheats_parse",
+      "value": "金手指文件解析失败"
+    },
+    {
+      "name": "err_layout_invalid",
+      "value": "布局文件无效"
+    },
+    {
+      "name": "err_uri_persist",
+      "value": "URI 权限持久化失败"
+    },
+    {
+      "name": "err_json_invalid",
+      "value": "无效的 JSON 格式"
+    },
+    {
+      "name": "err_not_backup_file",
+      "value": "不是有效的设置备份文件"
+    },
+    {
+      "name": "err_version_too_high",
+      "value": "备份文件版本过高，请更新应用"
+    },
+    {
+      "name": "lang_change_title",
+      "value": "语言已更改"
+    },
+    {
+      "name": "lang_change_message",
+      "value": "语言设置已保存，需要重启应用才能完全生效。是否立即重启？"
+    },
+    {
+      "name": "restart_now",
+      "value": "立即重启"
+    },
+    {
+      "name": "restart_later",
+      "value": "稍后"
+    }
+  ]
+}
